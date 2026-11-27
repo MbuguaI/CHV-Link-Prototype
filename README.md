@@ -2,9 +2,11 @@
 
 A browser-based prototype for community health volunteer workflows.
 
-## Live demo
+## Enable GitHub Pages
 
-The prototype is published with GitHub Pages:
+In the repository, open **Settings → Pages**. Under **Build and deployment**,
+choose **Deploy from a branch**, select `main` and `/(root)`, then save. Once
+GitHub finishes deploying, the site will be available at:
 
 https://mbuguai.github.io/CHV-Link-Prototype/
 
